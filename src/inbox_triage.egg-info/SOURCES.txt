@@ -1,5 +1,6 @@
 README.md
 pyproject.toml
+src/inbox/models.py
 src/inbox_triage.egg-info/PKG-INFO
 src/inbox_triage.egg-info/SOURCES.txt
 src/inbox_triage.egg-info/dependency_links.txt
