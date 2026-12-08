@@ -2,3 +2,6 @@
 credentials.json
 token.json
 *.db
+__pycache__/
+*.py[cod]
+*.egg-info/
