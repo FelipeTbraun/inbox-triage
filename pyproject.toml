@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "inbox-triage"
+version = "0.1.0"
+description = "Projeto de estudos: triagem de e-mails por importância"
+requires-python = ">=3.11"
+dependencies = [
+    "pydantic>=2.0",
+    "python-dotenv>=1.0",
+    "google-genai>=1.0",
+]
+
+[project.scripts]
+inbox = "inbox.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
