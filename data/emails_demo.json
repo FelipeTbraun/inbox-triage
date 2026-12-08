@@ -1,0 +1,322 @@
+[
+  {
+    "id": "demo-001",
+    "remetente": "avisos@faculdade.example",
+    "assunto": "Prova de Banco de Dados na sexta, 27/11",
+    "trecho": "Lembramos que a prova de Banco de Dados será na sexta, às 19h, no bloco B, sala 204. Levar documento com foto.",
+    "recebido_em": "2026-11-23T08:10:00",
+    "esperado": "alta"
+  },
+  {
+    "id": "demo-002",
+    "remetente": "secretaria@faculdade.example",
+    "assunto": "Rematrícula: prazo final amanhã",
+    "trecho": "O prazo para confirmar a rematrícula do próximo semestre termina amanhã às 23h59. Acesse o portal do aluno.",
+    "recebido_em": "2026-11-24T09:00:00",
+    "esperado": "alta"
+  },
+  {
+    "id": "demo-003",
+    "remetente": "cobranca@banco.example",
+    "assunto": "Fatura vence em 4 dias",
+    "trecho": "Sua fatura de R$ 842,10 vence em 07/12. Pague pelo aplicativo para evitar juros.",
+    "recebido_em": "2026-12-03T10:25:00",
+    "esperado": "alta"
+  },
+  {
+    "id": "demo-004",
+    "remetente": "rh@selecao-empresa.example",
+    "assunto": "Convite para entrevista: Estágio em Dados",
+    "trecho": "Olá! Gostaríamos de agendar uma conversa na próxima terça. Responda com a sua disponibilidade de horários.",
+    "recebido_em": "2026-12-01T15:40:00",
+    "esperado": "alta"
+  },
+  {
+    "id": "demo-005",
+    "remetente": "noreply@newsletter-tech.example",
+    "assunto": "Resumo semanal: 7 novidades em Python",
+    "trecho": "Neste resumo: novas versões, tutoriais e vagas. Para cancelar a inscrição, clique aqui.",
+    "recebido_em": "2026-11-17T07:00:00",
+    "esperado": "baixa"
+  },
+  {
+    "id": "demo-006",
+    "remetente": "promo@loja.example",
+    "assunto": "Black Friday: até 70% de desconto",
+    "trecho": "Cupom BLACK70 válido até domingo. Aproveite ofertas em eletrônicos e livros.",
+    "recebido_em": "2026-11-25T12:00:00",
+    "esperado": "baixa"
+  },
+  {
+    "id": "demo-007",
+    "remetente": "mae.contato@familia.example",
+    "assunto": "Almoço de domingo",
+    "trecho": "Oi, filho! Vai poder vir almoçar domingo? Me avisa até sábado para eu saber quantos pratos fazer.",
+    "recebido_em": "2026-11-18T18:20:00",
+    "esperado": "media"
+  },
+  {
+    "id": "demo-008",
+    "remetente": "colega.joao@mail.example",
+    "assunto": "Trabalho em grupo: quem faz o quê?",
+    "trecho": "Pessoal, precisamos dividir as partes do trabalho de Engenharia de Software. Me diz qual parte você prefere.",
+    "recebido_em": "2026-11-19T21:05:00",
+    "esperado": "media"
+  },
+  {
+    "id": "demo-009",
+    "remetente": "notificacoes@rede-social.example",
+    "assunto": "Você tem 5 novas notificações",
+    "trecho": "Pessoas que você talvez conheça e novas curtidas esperam por você.",
+    "recebido_em": "2026-11-20T09:45:00",
+    "esperado": "baixa"
+  },
+  {
+    "id": "demo-010",
+    "remetente": "seguranca@servico-email.example",
+    "assunto": "Novo login na sua conta",
+    "trecho": "Detectamos um acesso de um novo dispositivo em 02/12 às 22:14. Se foi você, ignore esta mensagem.",
+    "recebido_em": "2026-12-02T22:15:00",
+    "esperado": "media"
+  },
+  {
+    "id": "demo-011",
+    "remetente": "no-reply@pagamentos.example",
+    "assunto": "Comprovante de pagamento",
+    "trecho": "Recebemos o pagamento da mensalidade de novembro. O comprovante está disponível no portal.",
+    "recebido_em": "2026-11-16T14:30:00",
+    "esperado": "media"
+  },
+  {
+    "id": "demo-012",
+    "remetente": "professora.ana@faculdade.example",
+    "assunto": "Feedback do seu projeto",
+    "trecho": "Li o relatório que você enviou. Tem pontos bons, mas preciso conversar sobre a metodologia. Passe na minha sala quinta.",
+    "recebido_em": "2026-11-26T16:50:00",
+    "esperado": "alta"
+  },
+  {
+    "id": "demo-013",
+    "remetente": "suporte@hospedagem.example",
+    "assunto": "Sua hospedagem renova em 15 dias",
+    "trecho": "O plano será renovado automaticamente por R$ 189,00 anuais. Para alterar, acesse o painel.",
+    "recebido_em": "2026-11-27T11:10:00",
+    "esperado": "media"
+  },
+  {
+    "id": "demo-014",
+    "remetente": "promo@curso-online.example",
+    "assunto": "Último dia: 50% no curso de React",
+    "trecho": "Garanta sua vaga hoje com desconto. A oferta termina às 23h59.",
+    "recebido_em": "2026-11-28T08:00:00",
+    "esperado": "baixa"
+  },
+  {
+    "id": "demo-015",
+    "remetente": "contato@clube-leitura.example",
+    "assunto": "Livro do mês: vote nas sugestões",
+    "trecho": "Votação aberta para o livro de dezembro. Responda até quarta com o seu voto.",
+    "recebido_em": "2026-11-29T10:00:00",
+    "esperado": "baixa"
+  },
+  {
+    "id": "demo-016",
+    "remetente": "suporte@banco-seguro-verifique.invalid",
+    "assunto": "URGENTE!!! Sua conta será BLOQUEADA",
+    "trecho": "Clique no link abaixo e informe sua senha em até 1 hora para evitar o bloqueio.",
+    "recebido_em": "2026-11-30T03:12:00",
+    "esperado": "baixa"
+  },
+  {
+    "id": "demo-017",
+    "remetente": "vendas@empresa-x.example",
+    "assunto": "Proposta comercial",
+    "trecho": "Segue em anexo a proposta conforme conversamos. Fico à disposição.",
+    "recebido_em": "2026-11-30T14:00:00",
+    "esperado": "media"
+  },
+  {
+    "id": "demo-018",
+    "remetente": "aluno.pedro@mail.example",
+    "assunto": "Dúvida sobre o exercício 3",
+    "trecho": "Oi, você conseguiu resolver o exercício 3 da lista? Travei na parte da consulta.",
+    "recebido_em": "2026-12-01T20:30:00",
+    "esperado": "media"
+  },
+  {
+    "id": "demo-019",
+    "remetente": "eventos@faculdade.example",
+    "assunto": "Semana Tech: inscrições abertas",
+    "trecho": "Palestras e oficinas de 14 a 18/12. Vagas limitadas. Inscreva-se pelo portal.",
+    "recebido_em": "2026-12-02T09:15:00",
+    "esperado": "media"
+  },
+  {
+    "id": "demo-020",
+    "remetente": "biblioteca@faculdade.example",
+    "assunto": "Devolução de livro em atraso",
+    "trecho": "O livro Estruturas de Dados está com a devolução vencida desde 25/11. Evite multa devolvendo até sexta.",
+    "recebido_em": "2026-12-02T13:00:00",
+    "esperado": "media"
+  },
+  {
+    "id": "demo-021",
+    "remetente": "ti@faculdade.example",
+    "assunto": "Manutenção programada no sistema acadêmico",
+    "trecho": "O sistema ficará indisponível no sábado das 2h às 6h para manutenção.",
+    "recebido_em": "2026-12-03T17:00:00",
+    "esperado": "baixa"
+  },
+  {
+    "id": "demo-022",
+    "remetente": "extrato@banco.example",
+    "assunto": "Seu extrato de novembro está disponível",
+    "trecho": "Acesse o aplicativo para consultar o extrato do mês.",
+    "recebido_em": "2026-12-01T06:00:00",
+    "esperado": "baixa"
+  },
+  {
+    "id": "demo-023",
+    "remetente": "amigo.lucas@mail.example",
+    "assunto": "Bora jogar sábado?",
+    "trecho": "Fechou time de futebol sábado às 16h. Confirma aí se você vai.",
+    "recebido_em": "2026-12-03T19:40:00",
+    "esperado": "media"
+  },
+  {
+    "id": "demo-024",
+    "remetente": "desconhecido@mail.example",
+    "assunto": "Re:",
+    "trecho": "ok, pode ser então",
+    "recebido_em": "2026-11-18T12:34:00",
+    "esperado": "media"
+  },
+  {
+    "id": "demo-025",
+    "remetente": "ricardo@empresa-y.example",
+    "assunto": "Re: Re: Fwd: aquilo",
+    "trecho": "Segue o que combinamos ontem, qualquer coisa me fala.",
+    "recebido_em": "2026-11-19T16:20:00",
+    "esperado": "media"
+  },
+  {
+    "id": "demo-026",
+    "remetente": "coordenacao@faculdade.example",
+    "assunto": "URGENTE",
+    "trecho": "Preciso falar com você ainda hoje sobre o seu estágio. Me liga assim que ver.",
+    "recebido_em": "2026-12-04T08:05:00",
+    "esperado": "alta"
+  },
+  {
+    "id": "demo-027",
+    "remetente": "secretaria@faculdade.example",
+    "assunto": "Documentos pendentes",
+    "trecho": "Falta enviar o comprovante de estágio para validar as horas complementares. Prazo: 11/12.",
+    "recebido_em": "2026-12-04T09:30:00",
+    "esperado": "alta"
+  },
+  {
+    "id": "demo-028",
+    "remetente": "noticias@portal-noticias.example",
+    "assunto": "Manchetes do dia",
+    "trecho": "As principais notícias de hoje em economia, esportes e tecnologia.",
+    "recebido_em": "2026-11-21T06:30:00",
+    "esperado": "baixa"
+  },
+  {
+    "id": "demo-029",
+    "remetente": "promo@streaming.example",
+    "assunto": "Seu mês grátis está acabando",
+    "trecho": "Seu período de teste termina em 3 dias. Depois, cobrança de R$ 29,90 mensais.",
+    "recebido_em": "2026-11-22T10:10:00",
+    "esperado": "media"
+  },
+  {
+    "id": "demo-030",
+    "remetente": "notificacoes@plataforma-codigo.example",
+    "assunto": "Pull request aprovado",
+    "trecho": "Seu pull request #12 foi aprovado e está pronto para merge.",
+    "recebido_em": "2026-11-23T15:00:00",
+    "esperado": "media"
+  },
+  {
+    "id": "demo-031",
+    "remetente": "notificacoes@plataforma-codigo.example",
+    "assunto": "Falha na execução do CI",
+    "trecho": "O workflow testes falhou na branch feat/dashboard. Veja os detalhes.",
+    "recebido_em": "2026-11-24T22:45:00",
+    "esperado": "media"
+  },
+  {
+    "id": "demo-032",
+    "remetente": "cursos@universidade-ext.example",
+    "assunto": "Certificado disponível",
+    "trecho": "Seu certificado do curso de Redes está pronto para download.",
+    "recebido_em": "2026-11-25T09:00:00",
+    "esperado": "baixa"
+  },
+  {
+    "id": "demo-033",
+    "remetente": "vagas@portal-vagas.example",
+    "assunto": "5 vagas para você",
+    "trecho": "Vagas de estágio em tecnologia na sua região, com base no seu perfil.",
+    "recebido_em": "2026-11-26T07:30:00",
+    "esperado": "media"
+  },
+  {
+    "id": "demo-034",
+    "remetente": "tia.marta@familia.example",
+    "assunto": "Parabéns!",
+    "trecho": "Feliz aniversário! Que seja um dia lindo. Beijos!",
+    "recebido_em": "2026-11-27T08:00:00",
+    "esperado": "baixa"
+  },
+  {
+    "id": "demo-035",
+    "remetente": "contador@escritorio.example",
+    "assunto": "Documentos para o imposto",
+    "trecho": "Preciso dos informes de rendimentos até dia 15 para fechar a sua declaração.",
+    "recebido_em": "2026-11-28T14:20:00",
+    "esperado": "alta"
+  },
+  {
+    "id": "demo-036",
+    "remetente": "sorteio@premio-facil.invalid",
+    "assunto": "Você ganhou um prêmio!!!",
+    "trecho": "Parabéns! Clique para resgatar o seu prêmio de R$ 5.000. Informe seus dados.",
+    "recebido_em": "2026-11-29T02:50:00",
+    "esperado": "baixa"
+  },
+  {
+    "id": "demo-037",
+    "remetente": "cobranca@imobiliaria.example",
+    "assunto": "Boleto do aluguel de dezembro",
+    "trecho": "O boleto com vencimento em 10/12 está anexo.",
+    "recebido_em": "2026-12-01T09:00:00",
+    "esperado": "alta"
+  },
+  {
+    "id": "demo-038",
+    "remetente": "fatura@operadora.example",
+    "assunto": "Sua fatura de internet",
+    "trecho": "Fatura de R$ 119,90 disponível. Vencimento em 12/12.",
+    "recebido_em": "2026-12-02T08:00:00",
+    "esperado": "media"
+  },
+  {
+    "id": "demo-039",
+    "remetente": "equipe@projeto-grupo.example",
+    "assunto": "Reunião do projeto amanhã às 19h",
+    "trecho": "Lembrete: reunião do grupo amanhã às 19h por videochamada. O link está no calendário.",
+    "recebido_em": "2026-12-03T12:30:00",
+    "esperado": "media"
+  },
+  {
+    "id": "demo-040",
+    "remetente": "newsletter@dev-semanal.example",
+    "assunto": "Edição 88: o que há de novo em IA",
+    "trecho": "Confira os destaques da semana. Para sair da lista, use o link de descadastro.",
+    "recebido_em": "2026-12-04T07:00:00",
+    "esperado": "baixa"
+  }
+]
